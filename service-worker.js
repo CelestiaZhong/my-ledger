@@ -1,5 +1,5 @@
-﻿﻿﻿﻿const CACHE_PREFIX = 'ledger-pwa-';
-const CACHE_NAME = `${CACHE_PREFIX}v54`;
+﻿﻿﻿﻿﻿﻿﻿﻿﻿const CACHE_PREFIX = 'ledger-pwa-';
+const CACHE_NAME = `${CACHE_PREFIX}v59`;
 const APP_SHELL = ['./記帳.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
